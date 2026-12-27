@@ -23,6 +23,13 @@ A console-based banking system developed using Python.
 - Dictionary
 - Set
 - Functions
+  
+##Contributors:
+**Sanskar-021**
+  did the create account part and PIN Validation, file handling, main function.
+**DiGvIjAy-IIIT**
+  did the deposit, withdrawal, check balance, transaction history, exit and the login part.##
+  
 - Conditional Statements
 - Loops
 
